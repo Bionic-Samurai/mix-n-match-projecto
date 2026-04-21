@@ -1,0 +1,39 @@
+/*This is my style.css*/
+@font-face {
+    font-family: Asimovian;
+    src: url(Asimovian-Regular.ttf);
+  }
+
+  body{
+    background-color: blanchedalmond;
+  }
+
+h1 {
+    border-style: groove;
+    border-width: 25px;
+    border-color: #1b6b70bb;
+    padding: 4px;
+    text-align: center;
+    color: #1f59a5;
+    font-family: Asimovian;
+}
+
+p{
+    font-family: Asimovian;
+    font-size: larger;
+    flex: 1;
+    justify-content:center;
+    /*this is my extra it aligns it to the center (da flex)*/
+    padding: 2%;
+    color: #3c0f57;
+}
+
+.caption{
+    font-family: Asimovian;
+    font-size: small;
+    color:#3c0f57;
+}
+
+.img-caption{
+    text-align: center;
+}
